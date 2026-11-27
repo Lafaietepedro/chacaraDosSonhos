@@ -1,8 +1,27 @@
 # Venue Eventos — demonstração Villa Aurora
 
+![Next.js 16](https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&logo=nextdotjs)
+![React 18](https://img.shields.io/badge/React-18-149ECA?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)
+![Prisma](https://img.shields.io/badge/Prisma-5.7-2D3748?style=flat-square&logo=prisma)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.3-06B6D4?style=flat-square&logo=tailwindcss)
+![Node Test Runner](https://img.shields.io/badge/Tests-node%3Atest-339933?style=flat-square&logo=nodedotjs)
+
 Venue Eventos é uma base full stack para operação de espaços de eventos. A interface pública atual usa a marca fictícia **Villa Aurora** para demonstrar o produto com dados, valores e imagens ilustrativos.
 
 Este é um projeto próprio da LPeM Software & Automation para portfólio técnico. Não representa um cliente, espaço ou operação comercial real.
+
+## Capturas de tela
+
+| Vitrine — Ambientes | Pacotes e precificação |
+| --- | --- |
+| ![Vitrine Villa Aurora — Ambientes](docs/screenshots/02-ambientes.png) | ![Pacotes e precificação](docs/screenshots/03-pacotes.png) |
+
+| Solicitação de reserva em etapas | Calendário de disponibilidade |
+| --- | --- |
+| ![Solicitação de reserva](docs/screenshots/booking.png) | ![Calendário de disponibilidade](docs/screenshots/04-disponibilidade.png) |
+
+O painel administrativo (`/dashboard`) conta ainda com visão geral operacional, calendário de bloqueios e geração de propostas em PDF ([ver captura do painel](docs/screenshots/dashboard-overview.png)).
 
 ## O problema demonstrado
 
